@@ -1,0 +1,107 @@
+body {
+    height: 2000px;
+    background-color: black;
+}
+
+/* Nav start */
+nav {
+    width: 600px;
+    height: 30px;
+    margin: auto;
+    box-sizing: border-box;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 20
+
+    /* background-color: blueviolet; */
+}
+
+nav ul li {
+    width: 100px;
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 6px;
+    text-align: center;
+
+
+    background-color: #eee;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+nav .logo {
+    margin-right: 120px;
+    margin-left: -23px
+}
+/* nav end */
+
+/* section sec-1 start */
+.sec-1 {
+    width: 600px;
+    height: 1800px;
+    margin: 50px auto 0px;
+
+    /* background-color: lightcoral; */
+}
+
+.sec-1 img {
+    display: block;
+    width: 90%; 
+    height: 190px;
+    margin: 55px auto;
+    box-sizing: border-box;
+    border: 3px solid gray;
+    box-shadow: 1px 1px 8px black;
+
+
+    background-color: red;
+}
+
+:root {
+    --top-position: 39px;
+}
+
+.sec-1 img:first-of-type {
+    position: sticky;
+    top: calc(var(--top-position));
+
+    border-color: #FAF3E0;
+    box-shadow: 5px 5px 10px 5px #FAF3E0;
+}
+.sec-1 img:nth-of-type(2) {
+    position: sticky;
+    top: calc(var(--top-position) + 10px);
+    border-color: #AFCBFF;
+    box-shadow: 5px 5px 10px 5px #AFCBFF;
+}
+.sec-1 img:nth-of-type(3) {
+    position: sticky;
+    top: calc(var(--top-position ) + 20px);
+    border-color: #E3D5CA;
+    box-shadow: 5px 5px 10px 5px #E3D5CA;
+}
+.sec-1 img:nth-of-type(4) {
+    position: sticky;
+    top: calc(var(--top-position) + 30px);
+    border-color: #BFD8B8;
+    box-shadow: 5px 5px 10px 5px #BFD8B8;
+}
+.sec-1 img:nth-of-type(5) {
+    position: sticky;
+    top: calc(var(--top-position) + 40px);
+    border-color: #E7A4B5;
+    box-shadow: 5px 5px 10px 5px #E7A4B5;
+}
+.sec-1 img:nth-of-type(6) {
+    position: sticky;
+    top: calc(var(--top-position) + 50px);
+    border-color: #6C7A89;
+    box-shadow: 5px 5px 10px 5px #6C7A89;
+    
+}
+/* section sec-1 end */
